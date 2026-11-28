@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head> <meta charset="UTF-8">
+<title>My Word Game</title> 
+<!-- Load PyScript CSS and JS -->
+<link rel="stylesheet" href="https://pyscript.net">
+<script type="module" src="https://pyscript.net">
+</script>
+</head> 
+<body> 
+<h1>Guess the Word</h1> <input type="text" id="guess-input" maxlength="5" placeholder="5-letter word">
+<button py-click="check_guess">Submit</button> 
+<p id="feedback"></p> 
+<!-- Link your Python game file --> 
+<script type="py" src="./main.py"></script>
+</body> 
+</html>
