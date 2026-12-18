@@ -4,12 +4,18 @@ Spyder Editor
 
 This is a temporary script file.
 """
-from pyscript import when
+from pyscript import when,document
 import random
 
 @when("click", "#submit-button")
 def check_guess(event):
+    guess_element = document.getElementById("guess-input")
     print("Checking your guess!")
+    print(guess_element.value)
+
+    result_element = document.getElementById("result")
+
+    result_element.textContent = "Correct!"
 
 def checkDup(word):
     if len(word) != len(set(word)):
