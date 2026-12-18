@@ -9,9 +9,13 @@
 </head> 
 <body> 
 <h1>Guess the Word</h1> <input type="text" id="guess-input" maxlength="5" placeholder="5-letter word">
-<button py-click="check_guess">Submit</button> 
-<p id="feedback"></p> 
+<input type="text" id="guess-input"
+       placeholder="Enter your guess">
+
+<button id="submit-button" type="button">Submit</button>
+
+<p id="result"></p>
 <!-- Link your Python game file --> 
-<script type="py" src="./gameLogic.py"></script>
+<script type="py" src="./gameLogic.py" terminal></script>
 </body> 
 </html>
