@@ -28,7 +28,8 @@ with open("fiveLetters.txt", "r", encoding="utf-8") as file:
 with open("sixLetters.txt", "r", encoding="utf-8") as file:
     content = file.read()
     sixLetters = content.split()
-numLetters = input("How many letters? ")
+#numLetters = input("How many letters? ")
+'''
 if numLetters == "4":
     wordLength = 4
     gameWordList = fourLetters
@@ -38,10 +39,14 @@ elif numLetters == "5":
 elif numLetters == "6":
     wordLength =6
     gameWordList = sixLetters
+'''
+wordLength = 5
+gameWordList = fiveLetters
 word = gameWordList[random.randint(0,len(gameWordList))]
 wordSet = set(word)
 print(word)
-newGuess = ""
+
+'''
 while newGuess != word:
     newGuess = input("Guess a word: ")
     #may want full list with duplicated and then check each time so that "pzlp" doesn't get hit with "no duplicates"
@@ -57,3 +62,4 @@ while newGuess != word:
         overlap = 2*wordLength - len(mergeSet)
         print(overlap)
 print("Correct!")
+'''
