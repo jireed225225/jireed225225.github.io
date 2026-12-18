@@ -1,0 +1,7 @@
+{
+    "files": {
+        "./fourLetters.txt": "./fourLetters.txt",
+        "./fiveLetters.txt": "./fiveLetters.txt",
+      "./sixLetters.txt": "./sixLetters.txt"
+    }
+}
