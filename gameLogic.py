@@ -4,8 +4,13 @@ Spyder Editor
 
 This is a temporary script file.
 """
-
+from pyscript import when
 import random
+
+@when("click", "#submit-button")
+def check_guess(event):
+    print("Checking your guess!")
+
 def checkDup(word):
     if len(word) != len(set(word)):
         return False
