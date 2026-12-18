@@ -1,0 +1,51 @@
+# -*- coding: utf-8 -*-
+"""
+Spyder Editor
+
+This is a temporary script file.
+"""
+
+import random
+def checkDup(word):
+    if len(word) != len(set(word)):
+        return False
+    else:
+            return True
+with open("fourLetters.txt", "r", encoding="utf-8") as file:
+    content = file.read()
+    fourLetters = content.split()
+with open("fiveLetters.txt", "r", encoding="utf-8") as file:
+    content = file.read()
+    fiveLetters = content.split()
+with open("sixLetters.txt", "r", encoding="utf-8") as file:
+    content = file.read()
+    sixLetters = content.split()
+numLetters = input("How many letters? ")
+if numLetters == "4":
+    wordLength = 4
+    gameWordList = fourLetters
+elif numLetters == "5":
+    wordLength = 5
+    gameWordList = fiveLetters
+elif numLetters == "6":
+    wordLength =6
+    gameWordList = sixLetters
+word = gameWordList[random.randint(0,len(gameWordList))]
+wordSet = set(word)
+print(word)
+newGuess = ""
+while newGuess != word:
+    newGuess = input("Guess a word: ")
+    #may want full list with duplicated and then check each time so that "pzlp" doesn't get hit with "no duplicates"
+    #and "moon" doesn't get hit with "not a real word"
+    if not checkDup(newGuess):
+        print("No Duplicate Letters!")
+    if newGuess not in gameWordList:
+        print("Guess must be a real word")
+    else:
+        mergeSet = wordSet.copy()
+        guessSet = set(newGuess)
+        mergeSet.update(guessSet)
+        overlap = 2*wordLength - len(mergeSet)
+        print(overlap)
+print("Correct!")
