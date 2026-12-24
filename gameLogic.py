@@ -86,6 +86,7 @@ def check_guess(event):
         print(overlap)
         result_element.textContent = newGuess+": "+str(overlap)
     guess_element.value = ""
+    guess_element.focus()
 def checkDup(word):
     if len(word) != len(set(word)):
         return False
@@ -134,7 +135,7 @@ def start_game(length):
     )
     document.getElementById("result").textContent = ""
     document.getElementById("guess-input").value = ""
-
+    document.getElementById("guess-input").focus()
 
 def end_Game():
     document.getElementById("start-screen").style.display = "block"
