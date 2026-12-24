@@ -5,6 +5,9 @@ print("test")
 from pyscript import when,document
 import random
 
+document.getElementById("test-message").innerText = "Python loaded!"
+
+
 with open("fourLetters.txt", "r", encoding="utf-8") as file:
     content = file.read()
     fourLetters = content.split()
