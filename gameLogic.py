@@ -81,7 +81,7 @@ def check_guess(event):
         overlap = 2*word_length - len(mergeSet)
         print(overlap)
         result_element.textContent = newGuess+" :"+str(overlap)
-        
+    guess_element.value = ""
 def checkDup(word):
     if len(word) != len(set(word)):
         return False
