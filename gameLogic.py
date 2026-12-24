@@ -51,7 +51,7 @@ def give_up(event):
 def check_guess(event):
     guess_element = document.getElementById("guess-input")
     print("Checking your guess!")
-    newGuess = guess_element.value
+    newGuess = guess_element.value.upper()
     print(newGuess)
 
     result_element = document.getElementById("result")
