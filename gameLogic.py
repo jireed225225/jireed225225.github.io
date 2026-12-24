@@ -56,18 +56,18 @@ def check_guess(event):
 
     result_element = document.getElementById("result")
 
-
-    if not checkDup(newGuess):
-        result_element.textContent = "No duplicate letters"
-        print("No Duplicate Letters!")
-    if newGuess not in guessList:
-        result_element.textContent = "Guess must be a real word"
-
-        print("Guess must be a real word")
-    elif newGuess == word:
+    if newGuess == word:
         result_element.textContent = "Correct!"
         what_next_element = document.getElementById("what-next")
         what_next_element.style.display = "block"
+    elif not checkDup(newGuess):
+        result_element.textContent = "No duplicate letters"
+        print("No Duplicate Letters!")
+    elif newGuess not in guessList:
+        result_element.textContent = "Guess must be a real word"
+
+        print("Guess must be a real word")
+
 
 
         #end_Game()
@@ -77,7 +77,7 @@ def check_guess(event):
         mergeSet.update(guessSet)
         overlap = 2*word_length - len(mergeSet)
         print(overlap)
-        result_element.textContent = overlap
+        result_element.textContent = newGuess+" :"+str(overlap)
         
 def checkDup(word):
     if len(word) != len(set(word)):
