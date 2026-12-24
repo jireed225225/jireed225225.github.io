@@ -12,18 +12,38 @@
 </script>
 </head> 
 <body> 
+
+<!-- START SCREEN -->
+<div id="start-screen">
+
+    <h2>Choose Your Word Length</h2>
+
+    <button id="four-letters">4 Letters</button>
+    <button id="five-letters">5 Letters</button>
+    <button id="six-letters">6 Letters</button>
+
+</div>
+<!-- GAME SCREEN -->
+<div id="game-screen" style="display: none;">
+
 <input type="text" id="guess-input"
        placeholder="Enter your guess">
 
 <button id="submit-button" type="button">Submit</button>
+<button id="give-up-button" type="button">Give Up</button>
 
 <p id="result"></p>
+<div id="what-next" style="display: none;">
+<button id="try-again">Try again</button>
+<button id="letter-choice">Choose a different length</button>
+
+</div>
+</div>
 <!-- Link your Python game file --> 
 
 <script type="py"
         src="./gameLogic.py"
-        config="./pyscript.json"
-        terminal>
+        config="./pyscript.json" terminal>
 </script>
 </body> 
 </html>
