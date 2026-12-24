@@ -126,6 +126,7 @@ def start_game(length):
 
     # Show the game screen
     document.getElementById("game-screen").style.display = "block"
+    document.getElementById("submit-give-up").style.display = "block"
     document.getElementById("what-next").style.display = "none"
     # Update the heading
     document.getElementById("game-title").textContent = (
