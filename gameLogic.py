@@ -48,6 +48,8 @@ def give_up(event):
     result_element = document.getElementById("result")
     result_element.textContent = word
     document.getElementById("what-next").style.display = "block"
+    document.getElementById("submit-give-up").style.display = "none"
+
 
 
 @when("click", "#submit-button")
@@ -63,6 +65,8 @@ def check_guess(event):
         result_element.textContent = "Correct!"
         what_next_element = document.getElementById("what-next")
         what_next_element.style.display = "block"
+        document.getElementById("submit-give-up").style.display = "none"
+
     elif not checkDup(newGuess):
         result_element.textContent = "No duplicate letters"
         print("No Duplicate Letters!")
