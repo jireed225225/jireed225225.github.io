@@ -3,8 +3,8 @@
         "./fourLetters.txt": "./fourLetters.txt",
         "./fiveLetters.txt": "./fiveLetters.txt",
       "./sixLetters.txt": "./sixLetters.txt",
-"./fourLettersGuess.txt": "./fourLettersGuess.txt",
-"./fiveLettersGuess.txt": "./fiveLettersGuess.txt",
-"./sixLettersGuess.txt": "./sixLettersGuess.txt"
+"./fourLettersScrab.txt": "./fourLettersScrab.txt",
+"./fiveLettersScrab.txt": "./fiveLettersScrab.txt",
+"./sixLettersScrab.txt": "./sixLettersScrab.txt"
     }
 }

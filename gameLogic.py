@@ -15,16 +15,16 @@ with open("sixLetters.txt", "r", encoding="utf-8") as file:
     content = file.read()
     sixLetters = content.split()
     print("got here")
-with open("fourLettersGuess.txt", "r", encoding="utf-8") as file:
+with open("fourLettersScrab.txt", "r", encoding="utf-8") as file:
     content = file.read()
     fourLettersGuess = content.split()
     print("made fourLettersGuess, element 5:",fourLettersGuess[5])
-with open("fiveLettersGuess.txt", "r", encoding="utf-8") as file:
+with open("fiveLettersScrab.txt", "r", encoding="utf-8") as file:
     content = file.read()
     fiveLettersGuess = content.split()
     print("made fiveLettersGuess, element 5:",fiveLettersGuess[5])
 
-with open("sixLettersGuess.txt", "r", encoding="utf-8") as file:
+with open("sixLettersScrab.txt", "r", encoding="utf-8") as file:
     content = file.read()
     sixLettersGuess = content.split()
     print("made sixLettersGuess, element 6:",fiveLettersGuess[5])
