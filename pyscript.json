@@ -2,6 +2,9 @@
     "files": {
         "./fourLetters.txt": "./fourLetters.txt",
         "./fiveLetters.txt": "./fiveLetters.txt",
-      "./sixLetters.txt": "./sixLetters.txt"
+      "./sixLetters.txt": "./sixLetters.txt",
+"./fourLettersGuess.txt": "./fourLettersGuess.txt",
+"./fiveLettersGuess.txt": "./fiveLettersGuess.txt",
+"./sixLettersGuess.txt": "./sixLettersGuess.txt"
     }
 }
